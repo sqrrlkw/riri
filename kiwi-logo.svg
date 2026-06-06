@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <!-- Body gradient -->
+    <radialGradient id="bodyGrad" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#8B6F47" />
+      <stop offset="70%" stop-color="#6B4F2F" />
+      <stop offset="100%" stop-color="#4A3520" />
+    </radialGradient>
+    <!-- Belly gradient -->
+    <radialGradient id="bellyGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4C4A8" />
+      <stop offset="100%" stop-color="#B8A88C" />
+    </radialGradient>
+    <!-- Beak gradient -->
+    <linearGradient id="beakGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8C87A" />
+      <stop offset="100%" stop-color="#C4A050" />
+    </linearGradient>
+    <!-- Shadow -->
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(0,0,0,0.15)" />
+      <stop offset="100%" stop-color="rgba(0,0,0,0)" />
+    </radialGradient>
+  </defs>
+
+  <!-- Shadow under feet -->
+  <ellipse cx="200" cy="340" rx="100" ry="18" fill="url(#shadow)" />
+
+  <!-- Left foot -->
+  <g stroke="#D4883A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="170" y1="290" x2="170" y2="325" />
+    <line x1="155" y1="330" x2="170" y2="320" />
+    <line x1="185" y1="330" x2="170" y2="320" />
+    <line x1="170" y1="320" x2="170" y2="340" />
+  </g>
+
+  <!-- Right foot -->
+  <g stroke="#D4883A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="230" y1="290" x2="230" y2="325" />
+    <line x1="215" y1="330" x2="230" y2="320" />
+    <line x1="245" y1="330" x2="230" y2="320" />
+    <line x1="230" y1="320" x2="230" y2="340" />
+  </g>
+
+  <!-- Body (main round shape - kiwi is round!) -->
+  <ellipse cx="200" cy="200" rx="130" ry="145" fill="url(#bodyGrad)" />
+
+  <!-- Belly -->
+  <ellipse cx="215" cy="220" rx="70" ry="85" fill="url(#bellyGrad)" opacity="0.5" />
+
+  <!-- Texture / fuzz effect - small strokes -->
+  <g stroke="#7A5F3F" stroke-width="1.5" stroke-linecap="round" opacity="0.3" fill="none">
+    <path d="M120,160 Q130,155 140,160" />
+    <path d="M110,180 Q120,175 130,180" />
+    <path d="M115,200 Q125,195 135,200" />
+    <path d="M130,140 Q140,135 150,138" />
+    <path d="M260,160 Q270,155 280,160" />
+    <path d="M270,180 Q280,175 290,180" />
+    <path d="M265,200 Q275,195 285,200" />
+    <path d="M105,220 Q115,215 125,218" />
+    <path d="M275,220 Q285,215 295,218" />
+    <path d="M190,320 Q200,315 210,320" />
+    <path d="M140,280 Q150,275 160,278" />
+    <path d="M240,280 Q250,275 260,278" />
+  </g>
+
+  <!-- Head (merging into body) -->
+  <ellipse cx="200" cy="120" rx="85" ry="75" fill="url(#bodyGrad)" />
+
+  <!-- Beak (long, curved down) -->
+  <path d="M280,105 Q340,95 355,120 Q350,125 345,125 Q335,110 280,118 Z" fill="url(#beakGrad)" />
+
+  <!-- Eye -->
+  <circle cx="240" cy="105" r="14" fill="#1A1A2E" />
+  <circle cx="244" cy="99" r="6" fill="white" />
+  <circle cx="237" cy="108" r="3" fill="white" opacity="0.5" />
+
+  <!-- Tiny wing (kiwis have tiny wings!) -->
+  <path d="M125,180 Q105,170 100,155 Q110,160 120,170 Q125,175 125,180 Z" fill="#5A3F25" />
+
+  <!-- Cheek blush -->
+  <ellipse cx="255" cy="120" rx="12" ry="8" fill="#E8A0A0" opacity="0.35" />
+
+  <!-- Label -->
+  <text x="200" y="385" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="36" font-weight="700" fill="#6B4F2F" letter-spacing="3">KIWI</text>
+</svg>
